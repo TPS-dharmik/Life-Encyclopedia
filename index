@@ -7,5 +7,7 @@
 </head>
 <body>
     <h1>This is the Demo Page</h1>
+
+    <a href="mailto:hello@example.com">Contact me</a>
 </body>
 </html>
