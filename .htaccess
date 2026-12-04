@@ -1,0 +1,3 @@
+DirectoryIndex index.php
+RewriteEngine On
+RewriteRule ^(species(/.*)?|species-photo(/.*)?|species-suggestions|index\.html)$ index.php [L]
